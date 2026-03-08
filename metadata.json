@@ -1,0 +1,8 @@
+{
+  "name": "TrustScan AI - Fake Review Detection Platform",
+  "description": "A comprehensive AI-powered platform for detecting fraudulent reviews using advanced NLP. Features include role-based dashboards, real-time analysis, explainable AI scores, and an integrated AI assistant.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
